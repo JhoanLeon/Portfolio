@@ -1,4 +1,4 @@
-# CIRCUIT-CONTROLLER
+# LOAD CONTROLLER
 
 ## Summary
 - Remote control of AC loads with current measurements
